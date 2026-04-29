@@ -1,52 +1,51 @@
 .buy {
-    background: url(../icons/footer.png) no-repeat center / cover;
-    padding-top: 150px;
-    padding-bottom: 150px;
-    .buy-content {
-        &__title {
-            color: #FFF;
-            font-family: 'Montserrat';
-            font-size: 40px;
-            font-style: normal;
-            font-weight: 700;
-            line-height: 57px; /* 142.5% */
-            letter-spacing: 0.2px;
-        }
-        &__item {
-            color: #FFF;
-            font-family: 'Montserrat';
-            font-size: 24px;
-            font-style: normal;
-            font-weight: 500;
-            line-height: 38px; /* 158.333% */
-            letter-spacing: 0.2px;
-        }
-        .footer-buttons {
-            &__item {
-                color: #FFF;
-                font-family: 'Montserrat';
-                font-size: 16px;
-                font-style: normal;
-                font-weight: 700;
-                line-height: 36px; /* 150% */
-                letter-spacing: 0.1px;
-                padding: 15px 30px;
-                border-radius: 10px;
-                border: none;
-                background: none;
-                transition: color 0.3s ease;
-            &:hover {
-                cursor: pointer;
-                color: #c6fa0c;
-            }
-            }
-            &__item:nth-child(1) {
-                background: #FA4A0C;
-            }
-            &__item:nth-child(2) {
-                border: 1px solid #FFF;
-            }
-
-        }
+  background: url(../icons/footer.webp) no-repeat center / cover;
+  padding-top: 150px;
+  padding-bottom: 150px;
+  .buy-content {
+    &__title {
+      color: #fff;
+      font-family: "Montserrat";
+      font-size: 40px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 57px; /* 142.5% */
+      letter-spacing: 0.2px;
     }
+    &__item {
+      color: #fff;
+      font-family: "Montserrat";
+      font-size: 24px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 38px; /* 158.333% */
+      letter-spacing: 0.2px;
+    }
+    .footer-buttons {
+      &__item {
+        color: #fff;
+        font-family: "Montserrat";
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 36px; /* 150% */
+        letter-spacing: 0.1px;
+        padding: 15px 30px;
+        border-radius: 10px;
+        border: none;
+        background: none;
+        opacity: 0.9;
+        transition: opacity 0.3s ease;
+        &:hover {
+          opacity: 1;
+        }
+      }
+      &__item:nth-child(1) {
+        background: #fa4a0c;
+      }
+      &__item:nth-child(2) {
+        border: 1px solid #fff;
+      }
+    }
+  }
 }
